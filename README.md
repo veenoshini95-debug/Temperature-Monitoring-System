@@ -4,7 +4,6 @@ The firmware is developed using ESP-IDF and FreeRTOS, with three main tasks and 
 Sensor task (sensor_task)
 Periodically reads temperature and humidity from the DHT11 sensor every 2 seconds.
 Sends the measured temperature to a FreeRTOS queue (sensor_queue).
-
 Control task (control_task)
 Receives the temperature value from the queue.
 Implements the temperature control logic using two thresholds:
@@ -22,7 +21,6 @@ Turns OFF Blue, Yellow, and White LEDs.
 Turns ON the Red LED (shutdown/alarm indication).
 Activates the buzzer and beeps 5 times.
 This task represents a safety and alert mechanism in the system.
-
 Button ISR (button_isr_handler)
 Triggered on falling edge when the button is pressed.
 Sets the SHUTDOWN_EVENT_BIT in the event group from ISR context.
