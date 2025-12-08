@@ -15,7 +15,7 @@ Control behaviour:
 If Temp ≥ 32°C → Blue LED ON (AC ON), others OFF.
 If Temp ≤ 28°C → Yellow LED ON (Heater ON), others OFF.
 If 28°C < Temp < 32°C → White LED ON (Comfort zone), others OFF.
-If the system is in shutdown state (Red LED ON), this task skips automatic control to respect the manual override.
+If the system is in shutdown state (Red LED ON), this task skips automatic control to respect the manual override.
 
 Safety task (safety_task)
 Uses an event group and listens for SHUTDOWN_EVENT_BIT.
